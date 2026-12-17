@@ -41,7 +41,7 @@ class TestLastClosedSession(unittest.TestCase):
 
 class TestInvestableSymbols(unittest.TestCase):
     def setUp(self):
-        # 与平台/selfcheck 一致，日期列用 object dtype（python date / None），
+        # 与平台口径一致，日期列用 object dtype（python date / None），
         # 避免 datetime64 与 date 直接比较的类型问题。
         self.sec = pd.DataFrame({
             "symbol": ["600000", "300750", "600001", "600002", "600003"],

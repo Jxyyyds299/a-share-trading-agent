@@ -349,7 +349,7 @@ class Agent(ArenaAgent):
 
     # ===================== 盘前反馈文件 =====================
     def _write_feedback(self, plan: Plan) -> None:
-        """写 planning-output/feedback.md（给学生看的说明，非交易指令）；失败只降级。"""
+        """写 planning-output/feedback.md（盘前说明文件，非交易指令）；失败只降级。"""
         weight_text = ", ".join(f"{k}={v:.3f}" for k, v in plan.target_weights.items()) or "空仓"
         text = (
             "# 全主板动量+大模型 Agent 盘前反馈\n\n"
