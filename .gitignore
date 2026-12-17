@@ -1,0 +1,31 @@
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# 环境变量与凭证（含账号密码，绝不提交）
+.env
+ca.crt
+*.pem
+*.key
+*.crt
+
+# 原始数据（平台受限，需通过研究通道自行获取）
+data/*.csv
+data/*.parquet
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# 编辑器与系统文件
+.vscode/
+.idea/
+.DS_Store
+~$*
+
+# 回测输出与日志
+out/
+*.log
